@@ -35,9 +35,9 @@ function Card({ icon: Icon, title, subtitle, onClick }) {
         "focus:outline-none focus:ring-2 focus:ring-black/10"
       )}
     >
-      <div className="h-12 w-12 rounded-2xl bg-orange-100/70 flex items-center justify-center">
-        <Icon className="h-6 w-6 text-orange-500" />
-      </div>
+     <div className="h-12 w-12 rounded-2xl bg-[#A0523C]/15 flex items-center justify-center">
+  <Icon className="h-6 w-6 text-[#A0523C]" />
+</div>
 
       <div className="text-center">
         <div className="text-[15px] font-semibold text-zinc-800">{title}</div>

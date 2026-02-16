@@ -10,7 +10,7 @@ export default function Layout({ children }) {
         {/* top header row */}
         <div className="flex items-start justify-between">
           <div className="text-sm font-semibold text-zinc-700">
-            {t(lang, { EL: "Καλωσήρθατε στο Galetso- The Quiet Escape.", EN: "Welcome to Galetso- The Quiet Escape." })}
+            {t(lang, { EL: "Καλωσήρθατε στο Galetso.", EN: "Welcome to Galetso." })}
           </div>
           <LanguageToggle />
         </div>
